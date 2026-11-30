@@ -1,6 +1,6 @@
 cask "tootoo" do
-  version "0.2.40"
-  sha256 "d61f765bb0ef39675618011757ef106cd79163474490db44e5ad19281302d22e"
+  version "0.2.41"
+  sha256 "70ab704cf6ef3f298117207e7e7f3e286dc3022705e023ca87f0d8fe9a70f832"
 
   url "https://github.com/uuuyuqi/tootoo/releases/download/v#{version}/TooToo-v#{version}-macos-universal.zip"
   name "TooToo"
