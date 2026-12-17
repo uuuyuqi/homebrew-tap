@@ -1,10 +1,10 @@
 cask "tootoo" do
-  version "0.2.65"
-  sha256 "46afe957514a0ace7076f1b6882f7880fa0df2db28e2e4fbf242f21199ff9043"
+  version "0.2.90"
+  sha256 "f6a06ccc1005926b69788e144123595d62befc5a179838f1bd2bb971988902aa"
 
   url "https://github.com/uuuyuqi/tootoo/releases/download/v#{version}/TooToo-v#{version}-macos-universal.zip"
   name "TooToo"
-  desc "Zero-dependency local AI coding telemetry console & macOS menu bar pet"
+  desc "macOS menu bar token usage monitor and bunny pet for AI coding tools"
   homepage "https://github.com/uuuyuqi/tootoo"
 
   depends_on macos: ">= :ventura"
